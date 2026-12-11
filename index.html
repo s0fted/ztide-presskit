@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZTIDE | Press Kit</title>
+<meta name="description" content="Press kit for ZTIDE, a single-player top-down zombie survival game by solo developer softed. Factsheet, description, trailer, screenshots, logo, and key art.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZTIDE Press Kit">
+<meta property="og:title" content="ZTIDE | Press Kit">
+<meta property="og:description" content="Thousands of zombies, and they never stop coming. Every shot pulls the horde. Scavenge, board up, survive the night. When rescue comes, decide: get out, take someone with you, or stay and fight on. Single-player top-down zombie survival.">
+<meta property="og:url" content="https://s0fted.github.io/ztide-presskit/">
+<meta property="og:image" content="https://s0fted.github.io/ztide-presskit/images/cover_1232x706.jpg">
+<meta property="og:image:width" content="1232">
+<meta property="og:image:height" content="706">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZTIDE | Press Kit">
+<meta name="twitter:image" content="https://s0fted.github.io/ztide-presskit/images/cover_1232x706.jpg">
+<link rel="icon" type="image/jpeg" href="images/icon_184.jpg">
+<link rel="apple-touch-icon" href="images/icon_184.jpg">
+<style>
+  :root {
+    --bg: #101412;
+    --panel: #18201c;
+    --panel-2: #212b26;
+    --line: #2f3d36;
+    --text: #e9efe9;
+    --muted: #a6b4aa;
+    --accent: #d8402f;
+    --accent-2: #ff6a55;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-2); }
+  a:hover { color: var(--accent); }
+  img { max-width: 100%; height: auto; display: block; }
+
+  /* Top bar */
+  .topbar {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(16, 20, 18, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar .wrap { display: flex; align-items: center; gap: 24px; padding-top: 10px; padding-bottom: 10px; }
+  .topbar .brand img { width: 92px; }
+  .topbar nav { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
+  .topbar nav a { color: var(--muted); text-decoration: none; }
+  .topbar nav a:hover { color: var(--accent); }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* Hero */
+  .hero { position: relative; background: #000; }
+  .hero img { width: 100%; max-height: 78vh; object-fit: cover; object-position: center; }
+  .hero-intro { padding: 36px 0 4px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; }
+  .hero-intro .tagline { max-width: 640px; }
+  .hero-intro .tagline { font-size: 21px; line-height: 1.5; margin: 0 0 18px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 11px 20px; border-radius: 8px;
+    font-weight: 700; text-decoration: none; font-size: 15px;
+  }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: var(--accent-2); color: #1a0f08; }
+  .btn-ghost { border: 1px solid var(--line); color: var(--text); background: var(--panel); }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--text); }
+
+  /* Sections */
+  section { padding: 44px 0 8px; scroll-margin-top: 60px; }
+  h2 {
+    font-size: 15px; text-transform: uppercase; letter-spacing: .14em;
+    color: var(--accent); margin: 0 0 18px; padding-bottom: 10px;
+    border-bottom: 2px solid var(--line);
+  }
+  h3 { font-size: 20px; margin: 26px 0 6px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+
+  .layout { display: grid; grid-template-columns: 340px 1fr; gap: 40px; align-items: start; }
+
+  /* Factsheet */
+  .facts { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 22px; }
+  .facts dl { margin: 0; }
+  .facts .row { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .facts .row:last-child { border-bottom: 0; }
+  .facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); font-weight: 700; }
+  .facts dd { margin: 2px 0 0; font-size: 16px; word-break: break-word; }
+
+  .lead { font-size: 19px; }
+  .about h3:first-child { margin-top: 0; }
+  ul.clean { padding-left: 20px; margin: 0 0 14px; }
+  ul.clean li { margin: 4px 0; }
+
+  /* Mechanics */
+  .mech { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 16px; }
+  .mech li {
+    background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 8px; padding: 10px 14px; font-size: 16px;
+  }
+
+  /* Trailer */
+  .video { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #000; border: 1px solid var(--line); }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+  /* Galleries */
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .grid a { display: block; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
+  .grid a img { transition: transform .2s ease; width: 100%; }
+  .grid a:hover img { transform: scale(1.02); }
+  .grid figure { margin: 0; }
+  .grid figcaption { font-size: 13px; color: var(--muted); padding: 6px 2px 0; }
+  .grid.gifs { grid-template-columns: repeat(3, 1fr); }
+
+  /* Assets */
+  .assets { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+  .asset { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .asset .thumb { height: 140px; display: flex; align-items: center; justify-content: center; background: var(--panel-2); border-radius: 6px; overflow: hidden; }
+  .asset .thumb img { max-height: 140px; width: auto; object-fit: contain; }
+  .asset .thumb.checker { background: repeating-conic-gradient(#34403a 0% 25%, #27312c 0% 50%) 50% / 20px 20px; }
+  .asset .name { font-weight: 700; font-size: 15px; }
+  .asset .meta { font-size: 13px; color: var(--muted); }
+  .asset a.dl { margin-top: auto; font-size: 14px; font-weight: 700; text-decoration: none; }
+
+  .download { background: linear-gradient(135deg, #2a1a17, #141b18); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+  .download p { margin: 0; }
+
+  .notes p { color: var(--muted); }
+  .notes blockquote { margin: 0 0 14px; padding: 12px 16px; background: var(--panel); border-left: 3px solid var(--accent); border-radius: 6px; color: var(--text); }
+
+  footer { margin-top: 56px; border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 15px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; justify-content: space-between; }
+
+  @media (max-width: 860px) {
+    .grid { grid-template-columns: 1fr; }
+    .layout { grid-template-columns: 1fr; gap: 24px; }
+    .mech { grid-template-columns: 1fr; }
+    .grid.gifs { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .wrap { padding: 0 16px; }
+    .topbar nav { display: none; }
+    .hero img { max-height: none; }
+    .hero-intro { padding-top: 28px; }
+    .hero-intro .tagline { font-size: 18px; }
+    .grid, .grid.gifs { grid-template-columns: 1fr; }
+    .assets { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .asset .thumb { height: 110px; }
+    .asset .thumb img { max-height: 110px; }
+    section { padding-top: 34px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="ZTIDE"><img src="images/ztide_logo.png" alt="ZTIDE"></a>
+    <nav aria-label="Sections">
+      <a href="#factsheet">Factsheet</a>
+      <a href="#description">Description</a>
+      <a href="#trailer">Trailer</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#logo-art">Logo &amp; Art</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <img src="images/cover_1232x706.jpg" width="1232" height="706" alt="ZTIDE key art">
+</div>
+
+<main class="wrap">
+
+  <div class="hero-intro">
+    <div>
+      <p class="tagline">Thousands of zombies, and they never stop coming. Every shot pulls the horde.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://store.steampowered.com/app/5732490/ZTIDE/?utm_source=presskit&amp;utm_medium=web&amp;utm_campaign=evergreen&amp;utm_content=hero">Wishlist on Steam</a>
+        <a class="btn btn-ghost" href="https://github.com/s0fted/ztide-presskit/releases/download/trailer-2026-12/ZTIDE_Announcement_Trailer.mp4">Download trailer (MP4)</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="factsheet">
+    <div class="layout">
+      <div>
+        <h2>Factsheet</h2>
+        <div class="facts">
+          <dl>
+            <div class="row"><dt>Developer</dt><dd>softed (solo developer)</dd></div>
+            <div class="row"><dt>Release</dt><dd>2028 (Coming Soon on Steam)</dd></div>
+            <div class="row"><dt>Platforms</dt><dd>Windows, macOS</dd></div>
+            <div class="row"><dt>Languages</dt><dd>English, Russian, Simplified Chinese, Spanish, German</dd></div>
+            <div class="row"><dt>Price</dt><dd>TBA</dd></div>
+            <div class="row"><dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5732490/ZTIDE/?utm_source=presskit&amp;utm_medium=web&amp;utm_campaign=evergreen&amp;utm_content=factsheet">store.steampowered.com/app/5732490</a></dd></div>
+            <div class="row"><dt>Trailer</dt><dd><a href="https://youtu.be/7B2Z95vTWzY">youtu.be/7B2Z95vTWzY</a></dd></div>
+            <div class="row"><dt>Discord</dt><dd><a href="https://discord.gg/EHE4GSUuAK">discord.gg/EHE4GSUuAK</a></dd></div>
+            <div class="row"><dt>YouTube</dt><dd><a href="https://www.youtube.com/@softedgames">@softedgames</a></dd></div>
+            <div class="row"><dt>X</dt><dd><a href="https://x.com/s0fted">@s0fted</a></dd></div>
+            <div class="row"><dt>Instagram</dt><dd><a href="https://www.instagram.com/softedgames/">@softedgames</a></dd></div>
+            <div class="row"><dt>Press contact</dt><dd><a href="mailto:softed.games@gmail.com">softed.games@gmail.com</a></dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div id="description" class="about">
+        <h2>Description</h2>
+        <p class="lead">Thousands of zombies, and they never stop coming. Every shot pulls the horde. Scavenge, board up, survive the night. When rescue comes, decide: get out, take someone with you, or stay and fight on. Single-player top-down zombie survival.</p>
+
+        <h3>Live inside the horde</h3>
+        <p>Up to a thousand zombies on screen, and the city is never cleared. The horde moves like a tide: it drifts toward noise and tightens around anyone who stays in one place.</p>
+
+        <h3>Call the last helicopter</h3>
+        <p>Four parts are scattered across the city. Search the marked area, carry each part back by hand, assemble the transmitter and make the call. Then hold out until the helicopter lands.</p>
+
+        <h3>Night changes the rules</h3>
+        <p>Nights are short and dark. Your flashlight shows a cone of street, and red eyes in it. Runners overtake the walkers, spitters keep their distance, bombers burst, and something hunts after dark.</p>
+
+        <h3>Leave, or stay</h3>
+        <p>When the helicopter lands, it waits only so long. Get in and the run ends with your results. Or stay behind and keep going for as long as you last.</p>
+
+        <h3>Key Features</h3>
+        <ul class="clean">
+          <li>Up to 1,000 zombies on screen in one persistent city.</li>
+          <li>Six zombie types: walkers, runners, brutes, spitters, bombers and a night hunter.</li>
+          <li>Search houses for food, ammo, bandages and planks; craft what you need.</li>
+          <li>Board up a building and sleep in it; manage hunger, fatigue and bleeding.</li>
+          <li>Pistol, SMG, shotgun, rifles, melee, grenades and mines, plus a kick.</li>
+          <li>Survivors with tasks of their own.</li>
+          <li>Death keeps the run going; your run is saved to disk.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="trailer">
+    <h2>Trailer</h2>
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/7B2Z95vTWzY?rel=0" title="ZTIDE announcement trailer" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="muted" style="margin-top:10px">Watch on YouTube: <a href="https://youtu.be/7B2Z95vTWzY">youtu.be/7B2Z95vTWzY</a> &middot; <a href="https://github.com/s0fted/ztide-presskit/releases/download/trailer-2026-12/ZTIDE_Announcement_Trailer.mp4">Download MP4 (1080p, 35 MB)</a></p>
+  </section>
+
+  <section id="screenshots">
+    <h2>Screenshots</h2>
+    <p class="muted">Click a screenshot to open the full 1920&times;1080 image.</p>
+    <div class="grid">
+      <a href="images/00c_night_flashlight.jpg"><img src="images/00c_night_flashlight.jpg" width="1920" height="1080" loading="lazy" alt="Night: a flashlight cone and red eyes in the dark"></a>
+      <a href="images/01_market_street_day.jpg"><img src="images/01_market_street_day.jpg" width="1920" height="1080" loading="lazy" alt="Market street by day, with the horde closing in"></a>
+      <a href="images/06_warehouse_reload_night.jpg"><img src="images/06_warehouse_reload_night.jpg" width="1920" height="1080" loading="lazy" alt="Reloading in a warehouse at night"></a>
+    </div>
+  </section>
+
+  <section id="logo-art">
+    <h2>Logo &amp; Art</h2>
+    <div class="assets">
+      <div class="asset">
+        <div class="thumb checker"><img src="images/ztide_logo.png" width="1280" height="309" alt="ZTIDE logo"></div>
+        <div class="name">Logo</div><div class="meta">PNG, transparent, 1280&times;309</div>
+        <a class="dl" href="images/ztide_logo.png" download>Download</a>
+      </div>
+      <div class="asset">
+        <div class="thumb"><img src="images/cover_1232x706.jpg" width="1232" height="706" loading="lazy" alt="ZTIDE horizontal capsule"></div>
+        <div class="name">Capsule</div><div class="meta">JPG, 1232&times;706</div>
+        <a class="dl" href="images/cover_1232x706.jpg" download>Download</a>
+      </div>
+      <div class="asset">
+        <div class="thumb"><img src="images/cover_vertical_600x900.jpg" width="600" height="900" loading="lazy" alt="ZTIDE vertical capsule"></div>
+        <div class="name">Vertical capsule</div><div class="meta">JPG, 600&times;900</div>
+        <a class="dl" href="images/cover_vertical_600x900.jpg" download>Download</a>
+      </div>
+      <div class="asset">
+        <div class="thumb"><img src="images/icon_184.jpg" width="184" height="184" loading="lazy" alt="ZTIDE icon"></div>
+        <div class="name">Icon</div><div class="meta">JPG, 184&times;184</div>
+        <a class="dl" href="images/icon_184.jpg" download>Download</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <h2>Download</h2>
+    <div class="download">
+      <p>The announcement trailer in 1080p, ready to embed or cut into coverage.</p>
+      <a class="btn btn-primary" href="https://github.com/s0fted/ztide-presskit/releases/download/trailer-2026-12/ZTIDE_Announcement_Trailer.mp4">ZTIDE_Announcement_Trailer.mp4 (35 MB)</a>
+    </div>
+  </section>
+
+  <section id="notes" class="notes">
+    <h2>Credits &amp; Notes</h2>
+    <p>Art uses Synty Studios assets.</p>
+    <p>AI disclosure:</p>
+    <blockquote>The game’s code was written using generative AI. Some sound effects were created with generative AI during development, edited by the developer, and included in the game as prerecorded audio. The Steam store page text was also drafted with generative AI.</blockquote>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>Press contact: <a href="mailto:softed.games@gmail.com">softed.games@gmail.com</a></div>
+    <div><a href="https://store.steampowered.com/app/5732490/ZTIDE/?utm_source=presskit&amp;utm_medium=web&amp;utm_campaign=evergreen&amp;utm_content=footer">ZTIDE on Steam</a></div>
+    <div>&copy; 2026 softed</div>
+  </div>
+</footer>
+
+</body>
+</html>
