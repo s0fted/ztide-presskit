@@ -1,6 +1,6 @@
 # ZTIDE press kit
 
-ZTIDE is a single-player top-down zombie survival game about getting out. Up to 1,000 dead on screen, and they never stop coming. Scavenge food and ammo, board up a building to sleep in, and keep moving: every shot is noise. Find four radio parts, call the last helicopter, then leave or stay.
+Thousands of zombies, and they never stop coming. Every shot pulls the horde. Scavenge, board up, survive the night. When rescue comes, decide: get out, take someone with you, or stay and fight on. Single-player top-down zombie survival.
 
 - Steam: https://store.steampowered.com/app/5732490/ZTIDE/?utm_source=presskit&utm_medium=web&utm_campaign=evergreen&utm_content=readme
 - Trailer: https://youtu.be/7B2Z95vTWzY
